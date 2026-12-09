@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h2>Blockchain Ledger</h2><p><b>Status:</b> {{ '✅' if ok else '❌' }} {{ msg }}</p>
+<table><tr><th>#</th><th>Data</th><th>Prev hash</th><th>Hash</th></tr>
+{% for b in chain %}<tr><td>{{ b.index }}</td><td>{{ b.data.product_id or b.data.info }} {{ '– ' ~ b.data.name if b.data.name }}</td>
+<td class="hash">{{ b.previous_hash[:16] }}…</td><td class="hash">{{ b.hash[:16] }}…</td></tr>{% endfor %}</table></div>{% endblock %}

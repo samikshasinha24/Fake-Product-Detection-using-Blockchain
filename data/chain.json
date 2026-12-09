@@ -1,0 +1,102 @@
+[
+  {
+    "index": 0,
+    "timestamp": 1794655040.9426622,
+    "data": {
+      "info": "Genesis Block"
+    },
+    "previous_hash": "0",
+    "nonce": 3660,
+    "hash": "000d342650396a315b1cb4a31e23958e5062f72f11faec58a1bed62639342fa6"
+  },
+  {
+    "index": 1,
+    "timestamp": 1794656064.4563992,
+    "data": {
+      "product_id": "LAK-KAJ-001",
+      "name": "Lakme Eyeconic Kajal",
+      "company": "TechNova",
+      "manufacturer": "technova_11",
+      "batch": "LAK-BATCH-2026-001",
+      "manufactured_on": "2026-08-01"
+    },
+    "previous_hash": "000d342650396a315b1cb4a31e23958e5062f72f11faec58a1bed62639342fa6",
+    "nonce": 15170,
+    "hash": "000ed745a95f3e4f2ba8f69e70430bd822e8475df1e792a204b78f7c93d46942"
+  },
+  {
+    "index": 2,
+    "timestamp": 1794729311.1944427,
+    "data": {
+      "product_id": "SB-706",
+      "name": "Swiss Beauty ultimate shadow palette",
+      "company": "TechNova",
+      "manufacturer": "technova_11",
+      "batch": "330G22-SB706",
+      "manufactured_on": "2022-09-09"
+    },
+    "previous_hash": "000ed745a95f3e4f2ba8f69e70430bd822e8475df1e792a204b78f7c93d46942",
+    "nonce": 22907,
+    "hash": "000dda08a56198cd342a8b009eb6b7d534aec33502b1ebb5e6ad9154163844e7"
+  },
+  {
+    "index": 3,
+    "timestamp": 1796640298.8716745,
+    "data": {
+      "product_id": "02D1TJ",
+      "name": "Dell 65.0W AC Adapter",
+      "company": "TechNova",
+      "manufacturer": "technova_11",
+      "batch": "CH600-3A6-06TQ-A01",
+      "manufactured_on": "2023-10-06"
+    },
+    "previous_hash": "000dda08a56198cd342a8b009eb6b7d534aec33502b1ebb5e6ad9154163844e7",
+    "nonce": 347,
+    "hash": "000d85872b623cdda76c66224baebd8759066c26d72c25db7ea4ba0e575500bd"
+  },
+  {
+    "index": 4,
+    "timestamp": 1796710270.673642,
+    "data": {
+      "product_id": "01",
+      "name": "DICZONE-GEL",
+      "company": "TechNova4",
+      "manufacturer": "technova_13",
+      "batch": "Z26-772",
+      "manufactured_on": "2026-05-05"
+    },
+    "previous_hash": "000d85872b623cdda76c66224baebd8759066c26d72c25db7ea4ba0e575500bd",
+    "nonce": 3622,
+    "hash": "000990d7cff783869b6c678d9a962b10f10789baec73cfb4ab58aab3dee36424"
+  },
+  {
+    "index": 5,
+    "timestamp": 1796717374.2397778,
+    "data": {
+      "product_id": "308",
+      "name": "ABC",
+      "company": "XYZ",
+      "manufacturer": "technova_19",
+      "batch": "330H12-89B2",
+      "manufactured_on": "2026-06-09"
+    },
+    "previous_hash": "000990d7cff783869b6c678d9a962b10f10789baec73cfb4ab58aab3dee36424",
+    "nonce": 19504,
+    "hash": "000833b91664dea17aa06d51326bdd186c454b02480e4dad381180977c3e5aba"
+  },
+  {
+    "index": 6,
+    "timestamp": 1796732247.960746,
+    "data": {
+      "product_id": "04",
+      "name": "Dell 65.0W AC Adapter",
+      "company": "abc",
+      "manufacturer": "technova_134",
+      "batch": "35Q-DAB6-A02",
+      "manufactured_on": "2026-02-09"
+    },
+    "previous_hash": "000833b91664dea17aa06d51326bdd186c454b02480e4dad381180977c3e5aba",
+    "nonce": 240,
+    "hash": "00016092a68250d216d13a95bbe912342daab0ef1c49642c3ee22da0045bacef"
+  }
+]

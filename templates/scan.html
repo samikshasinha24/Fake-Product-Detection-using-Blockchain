@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h2>Verify a Product</h2>
+<p>Scan the QR code with your webcam, or enter the details manually.</p>
+<div id="reader" style="width:100%;max-width:420px"></div>
+<hr><form action="{{ url_for('verify') }}" method="get">
+<label>Product ID</label><input name="pid" required>
+<label>Hash (optional)</label><input name="h"><button>Verify</button></form></div>
+<script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+<script>
+function onScan(text){
+  try{ const u=new URL(text); window.location=u.pathname+u.search; }
+  catch(e){ window.location="{{ url_for('verify') }}?pid="+encodeURIComponent(text); }
+}
+new Html5QrcodeScanner("reader",{fps:10,qrbox:250}).render(onScan);
+</script>{% endblock %}

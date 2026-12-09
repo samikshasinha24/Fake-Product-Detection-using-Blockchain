@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h1>Fake Product Identification Using Blockchain</h1>
+<p>Manufacturers register products on a SHA-256 blockchain and get a unique QR code. Consumers scan the QR code to confirm the product is genuine.</p>
+<a class="btn" href="{{ url_for('scan') }}">I'm a Consumer – Verify</a>
+<a class="btn" href="{{ url_for('login') }}">I'm a Manufacturer</a></div>{% endblock %}

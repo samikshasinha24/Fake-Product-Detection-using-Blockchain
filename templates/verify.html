@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block content %}
+{% if status == 'genuine' %}
+<div class="result genuine"><h1>✅ Genuine Product</h1><p>This product is registered on the blockchain.</p></div>
+<div class="card"><table>
+<tr><th>Product ID</th><td>{{ block.data.product_id }}</td></tr><tr><th>Name</th><td>{{ block.data.name }}</td></tr>
+<tr><th>Company</th><td>{{ block.data.company }}</td></tr><tr><th>Batch</th><td>{{ block.data.batch }}</td></tr>
+<tr><th>Manufactured on</th><td>{{ block.data.manufactured_on }}</td></tr><tr><th>Block #</th><td>{{ block.index }}</td></tr>
+<tr><th>Block hash</th><td class="hash">{{ block.hash }}</td></tr>
+<tr><th>QR hash checked</th><td>{{ 'Yes – matched' if hash_checked else 'No (verified by Product ID only)' }}</td></tr></table></div>
+{% elif status == 'fake' %}
+<div class="result fake"><h1>❌ Counterfeit / Not Verified</h1><p>{{ message }}</p></div>
+{% elif status == 'tampered' %}
+<div class="result tampered"><h1>⚠️ Blockchain Tampered</h1><p>{{ message }}</p></div>
+{% else %}<div class="card"><p>No product given. <a href="{{ url_for('scan') }}">Go to scanner</a></p></div>{% endif %}
+{% endblock %}

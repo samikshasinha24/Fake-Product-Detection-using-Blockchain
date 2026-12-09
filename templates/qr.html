@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block content %}
+<div class="card" style="text-align:center"><h2>{{ block.data.name }} ({{ block.data.product_id }})</h2>
+<img src="data:image/png;base64,{{ qr }}" alt="QR code" width="260">
+<p class="hash">Block hash: {{ block.hash }}</p><p class="hash">{{ url }}</p>
+<a class="btn" download="{{ block.data.product_id }}.png" href="data:image/png;base64,{{ qr }}">Download QR</a>
+<a class="btn" href="{{ url_for('dashboard') }}">Back</a></div>{% endblock %}

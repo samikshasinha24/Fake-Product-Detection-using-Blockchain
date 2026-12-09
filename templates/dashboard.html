@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block content %}
+<div class="card"><h2>Add Product to Blockchain</h2>
+<form method="post"><label>Product ID</label><input name="product_id" placeholder="e.g. PRD-1001" required>
+<label>Product name</label><input name="name" required>
+<label>Batch number</label><input name="batch">
+<label>Manufacturing date</label><input type="date" name="mfg_date">
+<button>Add &amp; Generate QR</button></form></div>
+<div class="card"><h2>My Registered Products</h2>
+<table><tr><th>Block</th><th>Product ID</th><th>Name</th><th>Batch</th><th>QR</th></tr>
+{% for b in blocks %}<tr><td>#{{ b.index }}</td><td>{{ b.data.product_id }}</td><td>{{ b.data.name }}</td><td>{{ b.data.batch }}</td>
+<td><a href="{{ url_for('product_qr', pid=b.data.product_id) }}">View QR</a></td></tr>
+{% else %}<tr><td colspan="5">No products yet.</td></tr>{% endfor %}</table></div>{% endblock %}
